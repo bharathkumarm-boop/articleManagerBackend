@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Article Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🌿 Article Board</h1>
+
+    <!-- CREATE -->
+    <div class="card create-card">
+      <h2>Create Article</h2>
+      <input id="title" placeholder="Title">
+      <textarea id="content" placeholder="Content"></textarea>
+      <button onclick="createArticle()">Create</button>
+    </div>
+
+    <!-- PUBLISHED -->
+    <h2 class="section-title">Published</h2>
+    <div id="published" class="grid large"></div>
+
+    <!-- DRAFT -->
+    <h2 class="section-title">Drafts</h2>
+    <div id="draft" class="grid small"></div>
+
+    <!-- ARCHIVED -->
+    <h2 class="section-title">Archived</h2>
+    <div id="archived" class="grid small"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
